@@ -72,8 +72,18 @@ button.ghost{background:none;border:1px solid var(--plum);color:var(--plum);font
 .tool-sec{margin-top:20px;padding-top:16px;border-top:1px solid #d9c9a3}
 .tool-sec p.h{font-weight:600;font-size:13px;text-transform:uppercase;letter-spacing:.05em;color:#6b5a45;margin:0 0 10px}
 footer{text-align:center;margin-top:30px;color:var(--parch-d);font-size:12px}
-</style></head><body><div class="wrap">
-<header><h1>The Hearthfire Ledger</h1><p>The Fractured Conclave &middot; Commander League 5 &middot; Oct 5 &ndash; Nov 7</p></header>
+</style><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=EB+Garamond:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap">
+<style id="hearth-league-header">
+.hearth-league-header .hearth-brand{display:flex;align-items:center;gap:16px;width:fit-content;margin:0 0 1.25rem;color:var(--hearth-brand-gold,#edc765);text-decoration:none;text-align:left}
+.hearth-league-header .hearth-brand img{width:72px;height:72px;object-fit:contain;flex:none}
+.hearth-league-header .hearth-brand span{font:700 17px/1.4 Cinzel,Georgia,serif;letter-spacing:2px}
+.hearth-league-header .hearth-brand small{display:block;margin-top:.35rem;color:inherit;font:500 9px/1.4 'JetBrains Mono',monospace;letter-spacing:3px}
+.hearth-league-header h1{font-family:Cinzel,Georgia,serif;font-weight:700}
+.hearth-league-header p{font-family:'EB Garamond',Georgia,serif;font-size:1.15rem}
+.hearth-league-header .hearth-brand:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+@media(max-width:480px){.hearth-league-header .hearth-brand{gap:12px}.hearth-league-header .hearth-brand img{width:54px;height:54px}.hearth-league-header .hearth-brand span{font-size:15px}}
+.hearth-league-header .hearth-brand{margin-inline:auto}</style></head><body><div class="wrap">
+<header class="hearth-league-header"><a class="hearth-brand" href="#" aria-label="Cosmic Hearth Games, top of page"><img width="72" height="72" alt="" src="https://five-year-mission.vercel.app/assets/hearth-logo-xhJOm6nG.webp"><span>COSMIC HEARTH<small>GATHER. PLAY. UNWIND.</small></span></a><h1>The Hearthfire Ledger</h1><p>The Fractured Conclave &middot; Commander League 5 &middot; Oct 5 &ndash; Nov 7</p></header>
 <nav class="tabs"><button id="tS" class="active" onclick="showTab('submit')">Submit Week</button><button id="tB" onclick="showTab('board')">Standings</button></nav>
 
 <div id="tabSubmit" class="panel">
